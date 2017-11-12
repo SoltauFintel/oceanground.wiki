@@ -36,6 +36,8 @@ see [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-fram
 ## IdOfAllowedUser
 It is "Facebook#" plus your Facebook user id.
 
+How to get your Facebook user id? Just enter any value (e.g. "Facebook#0") and try to log in. In the error console you can see your real user id.
+
 ## dbhost
 Default: localhost
 
