@@ -1,5 +1,13 @@
 # AppConfig.properties
 
+You must set "port", "host" and "webhost".
+
+You must set "IdOfAllowedUser" and the facebook values if "auth" is not false.
+
+You should set "imagePrefix".
+
+You should set "dbhost", "dbuser" and "dbpw" if you want to use a secure database.
+
 ## port
 Container Port. This is the port the program listens inside the container. Usually 9032 is used.
 
