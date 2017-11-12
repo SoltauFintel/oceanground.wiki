@@ -27,11 +27,19 @@ Default: "/rest/_"
 
 Alternative value for restfolder. If the resource is not accessible with restfolder OceanGround tries restfolder2.
 
-## host
-Protocol + web host name (or IP address) [+ host port number] of the container. It is needed for the Login callback. The oceangroundupdater Container has got another port number.
+## auth
+Set it to false if you run OceanGround on your local computer. Set it to true if you run OceanGround in the web.
+
+## IdOfAllowedUser
+It is "Facebook#" plus your Facebook user id.
+This value is not needed if the auth option was set to false.
+
+How to get your Facebook user id? Just enter any value (e.g. "Facebook#0") and try to log in. In the error console you can see your real user id.
 
 ## Facebook values
 see German [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-framework_de)
+
+You don't need these values if you set auth to false.
 
 You need values for the keys "facebook.key" and "facebook.state" from the Facebook Developer Center.
 You also need "facebook.secret" and "facebook.url".
@@ -42,19 +50,13 @@ any value
 ### facebook.url
 The value must be "https://graph.facebook.com/v2.9/me".
 
-## auth
-Set it to false if you run OceanGround on your local computer. Set it to true if you run OceanGround in the web.
-
-## IdOfAllowedUser
-It is "Facebook#" plus your Facebook user id.
-This value is not needed if the auth option was set to false.
-
-How to get your Facebook user id? Just enter any value (e.g. "Facebook#0") and try to log in. In the error console you can see your real user id.
-
 ## dbhost
 Default: localhost
 
 The host name [and the port] of the server that contains the MongoDB database.
+
+## host
+Protocol + web host name (or IP address) [+ host port number] of the container. It is needed for the Login callback. The oceangroundupdater Container has got another port number.
 
 ## dbname
 Default: oceanground
