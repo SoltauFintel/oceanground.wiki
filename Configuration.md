@@ -35,3 +35,17 @@ see [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-fram
 
 ## IdOfAllowedUser
 It is "Facebook#" plus your Facebook user id.
+
+## dbhost
+The host name [and the port] of the server that contains the MongoDB database. Default: localhost
+
+## dbname
+The database name. Default: oceanground
+
+OceanGround creates collections with the names "Container" and "KnownUser".
+
+## dbuser
+The MongoDB user name. Don't use this option if no user login is needed.
+
+## dbpw
+The readable password for the MongoDB user. Don't use this option if no user password is needed.
