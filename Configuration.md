@@ -37,10 +37,14 @@ see [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-fram
 It is "Facebook#" plus your Facebook user id.
 
 ## dbhost
-The host name [and the port] of the server that contains the MongoDB database. Default: localhost
+Default: localhost
+
+The host name [and the port] of the server that contains the MongoDB database.
 
 ## dbname
-The database name. Default: oceanground
+Default: oceanground
+
+The database name. MongoDB version 3.2.6 was used for development.
 
 OceanGround creates collections with the names "Container" and "KnownUser".
 
