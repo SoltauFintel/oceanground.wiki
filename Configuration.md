@@ -1,7 +1,7 @@
 # AppConfig.properties
 
 ## port
-Container Port. This is the port the program listens inside the container.
+Container Port. This is the port the program listens inside the container. Usually 9032 is used.
 
 ## development
 Must be false in production.
