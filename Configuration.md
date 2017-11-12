@@ -33,8 +33,12 @@ Protocol + web host name (or IP address) [+ host port number] of the container. 
 ## facebook values
 see [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-framework_de)
 
+## auth
+Set it to false if you run OceanGround on your local computer. Set it to true if you run OceanGround in the web.
+
 ## IdOfAllowedUser
 It is "Facebook#" plus your Facebook user id.
+This value is not needed if the auth option was set to false.
 
 How to get your Facebook user id? Just enter any value (e.g. "Facebook#0") and try to log in. In the error console you can see your real user id.
 
