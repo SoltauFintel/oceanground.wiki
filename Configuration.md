@@ -30,8 +30,17 @@ Alternative value for restfolder. If the resource is not accessible with restfol
 ## host
 Protocol + web host name (or IP address) [+ host port number] of the container. It is needed for the Login callback. The oceangroundupdater Container has got another port number.
 
-## facebook values
-see [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-framework_de)
+## Facebook values
+see German [Maja documentation](https://github.com/SoltauFintel/maja-web/wiki/Maja-framework_de)
+
+You need values for the keys "facebook.key" and "facebook.state" from the Facebook Developer Center.
+You also need "facebook.secret" and "facebook.url".
+
+### facebook.secret
+any value
+
+### facebook.url
+The value must be "https://graph.facebook.com/v2.9/me".
 
 ## auth
 Set it to false if you run OceanGround on your local computer. Set it to true if you run OceanGround in the web.
